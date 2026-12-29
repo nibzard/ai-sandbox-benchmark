@@ -40,3 +40,11 @@ providers:
     # STEEL_API_KEY - required API key
     # STEEL_VCPU / STEEL_MEMORY_MIB - optional machine size (default: 2 vCPU, 2048 MiB)
     # STEEL_EXEC_TIMEOUT_SECONDS - optional per-command timeout (default: 900)
+  chronovm:
+    # ChronoVM specific configuration
+    # ChronoVM KVM microVMs are configured via environment variables:
+    # CHRONOVM_API_KEY            - required API key
+    # CHRONOVM_TEMPLATE           - sandbox template (default: smp-4vcpu)
+    # CHRONOVM_VCPUS              - vCPU count (default: 4)
+    # CHRONOVM_MEM_MIB            - memory in MiB (default: 8192)
+    # CHRONOVM_EXEC_TIMEOUT_SECONDS - per-command timeout (default: 900)

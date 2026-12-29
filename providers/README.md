@@ -13,6 +13,7 @@ The benchmark currently supports the following execution environments:
 - **Local** - Local machine execution for baseline comparison (local.py)
 - **Morph** - Morph Cloud platform for secure AI code execution (morph.py)
 - **Steel** - Full Linux computers accessed through the Steel API (steel.py)
+- **ChronoVM** - KVM microVM sandboxes accessed through the ChronoVM REST API (chronovm.py)
 
 ## Provider Setup Instructions
 
